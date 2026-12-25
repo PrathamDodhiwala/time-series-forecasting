@@ -41,7 +41,7 @@ time-series-forecasting/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/time-series-forecasting.git
+git clone https://github.com/PrathamDodhiwala/time-series-forecasting.git
 cd time-series-forecasting
 ```
 
@@ -62,7 +62,7 @@ pip install streamlit pandas numpy matplotlib statsmodels prophet
 ## ▶️ Run the App
 
 ```bash
-python -m streamlit run time_series_forecasting_app.py
+python -m streamlit run "Time series forecasting.py"
 ```
 
 Then open:
@@ -112,7 +112,7 @@ http://localhost:8501
 * If Streamlit command doesn’t work:
 
   ```bash
-  python -m streamlit run time_series_forecasting_app.py
+  python -m streamlit run "Time series forecasting.py"
   ```
 
 
